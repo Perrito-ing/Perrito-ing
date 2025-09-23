@@ -13,14 +13,7 @@ Apasionado por convertir datos en información útil para la toma de decisiones.
 ---
 
 ## 🚀 Un poco más sobre mí
-- Me interesa unir **Ciencia de Datos** con **Marketing y Negocio** para crear soluciones estratégicas.
-- Disfruto aprender constantemente y compartir conocimiento.
+- Disfruto aprender constantemente y desarrollar habilidades nuevas.
 - Abierto a colaboraciones y nuevos retos.
-
----
-
-## 📫 Cómo contactarme
-- [LinkedIn](https://www.linkedin.com/in/sebastian-guzman-76a933385/))  
-- [Correo Electrónico](mailto:tu_correo@ejemplo.com)
 
 ---
